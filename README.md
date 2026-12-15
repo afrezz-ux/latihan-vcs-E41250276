@@ -19,3 +19,8 @@ Standarisasi Coding tentang Pengenalan Version Control dan Git.
 1. Commit 1: Membuat README awal
 2. Commit 2: Menambahkan .gitignore
 3. Commit 3: Menambahkan bagian riwayat pengembangan
+
+## Berkas Pengumpulan
+- [Screenshot git log](screenshot-git-log-E41250276.png)
+- [Laporan Tugas 2 (PDF)](Tugas2_VCS_E41250276_Afreiza_Danda_Alfalah.pdf)
+- [Sumber laporan Tugas 2](Tugas2_VCS_E41250276_Afreiza_Danda_Alfalah.md)
